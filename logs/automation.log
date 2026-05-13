@@ -2,3 +2,263 @@
 00:02:24.341 [main] INFO  - the user is on Home page
 00:02:30.043 [main] INFO  - the user selects Chennai
 00:02:30.329 [main] INFO  - the popular used cars should be displayed
+09:47:56.990 [main] INFO  - the user is on the home page
+09:47:57.034 [main] INFO  - the user clicks the login icon
+09:47:57.238 [main] INFO  - the user clicks the Google sign-in button
+09:47:59.532 [main] INFO  - the user enters an invalid email from excel
+09:48:01.671 [main] INFO  - the user clicks Next
+09:48:02.016 [main] INFO  - error message should be displayed
+09:48:14.564 [main] INFO  - the user is on the home page
+09:48:14.569 [main] INFO  - the user clicks the login icon
+09:48:14.760 [main] INFO  - the user clicks the Google sign-in button
+09:48:17.035 [main] INFO  - the user enters an invalid email from excel
+09:48:23.585 [main] INFO  - the user clicks Next
+09:48:23.920 [main] INFO  - error message should be displayed
+09:48:56.752 [main] INFO  - the user is on the home page
+09:48:56.754 [main] INFO  - the user clicks the login icon
+09:48:57.000 [main] INFO  - the user clicks the Google sign-in button
+09:48:59.300 [main] INFO  - the user enters an invalid email from excel
+09:49:01.878 [main] INFO  - the user clicks Next
+09:49:02.088 [main] INFO  - error message should be displayed
+09:49:11.284 [main] INFO  - the user is on the home page
+09:49:11.303 [main] INFO  - the user clicks the login icon
+09:49:14.645 [main] INFO  - the user clicks the Google sign-in button
+09:49:16.893 [main] INFO  - the user enters an invalid email from excel
+09:49:18.793 [main] INFO  - the user clicks Next
+09:49:19.098 [main] INFO  - error message should be displayed
+09:49:28.584 [main] INFO  - the user is on the home page
+09:49:28.591 [main] INFO  - the user clicks the login icon
+09:49:32.023 [main] INFO  - the user clicks the Google sign-in button
+09:49:34.269 [main] INFO  - the user enters an invalid email from excel
+09:49:36.401 [main] INFO  - the user clicks Next
+09:49:36.805 [main] INFO  - error message should be displayed
+09:49:53.744 [main] INFO  - the user is on the Home page
+09:49:53.744 [main] INFO  - the user navigates to the Upcoming Bikes page
+09:49:56.763 [main] INFO  - the user applies the Honda brand filter
+09:49:58.602 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+09:49:59.788 [main] INFO  - each bike should have a non empty name
+09:49:59.791 [main] INFO  - each bike should have a non empty price
+09:49:59.791 [main] INFO  - each bike should have a non empty expected launch date
+09:50:11.566 [main] INFO  - the user is on Home page
+09:50:11.566 [main] INFO  - the user is on Home page
+09:50:14.798 [main] INFO  - the user selects Chennai
+09:50:15.045 [main] INFO  - the popular used cars should be displayed
+18:20:23.364 [main] INFO  - the user is on the home page
+18:20:23.530 [main] INFO  - the user clicks the login icon
+18:20:23.990 [main] INFO  - the user clicks the Google sign-in button
+18:20:26.754 [main] INFO  - the user enters an invalid email from excel
+18:20:56.633 [main] INFO  - the user is on the home page
+18:20:56.640 [main] INFO  - the user clicks the login icon
+18:20:57.184 [main] INFO  - the user clicks the Google sign-in button
+18:21:13.333 [main] INFO  - the user is on the home page
+18:21:13.375 [main] INFO  - the user clicks the login icon
+18:21:25.548 [main] INFO  - the user is on the home page
+18:21:25.565 [main] INFO  - the user clicks the login icon
+18:22:11.173 [main] INFO  - the user is on the home page
+18:22:11.272 [main] INFO  - the user clicks the login icon
+18:22:11.679 [main] INFO  - the user clicks the Google sign-in button
+18:22:14.414 [main] INFO  - the user enters an invalid email from excel
+18:22:17.764 [main] INFO  - the user clicks Next
+18:22:18.624 [main] INFO  - error message should be displayed
+18:23:03.258 [main] INFO  - the user is on the home page
+18:23:03.262 [main] INFO  - the user clicks the login icon
+18:23:20.859 [main] INFO  - the user is on the home page
+18:23:20.872 [main] INFO  - the user clicks the login icon
+18:23:35.746 [main] INFO  - the user is on the home page
+18:23:35.755 [main] INFO  - the user clicks the login icon
+18:23:36.137 [main] INFO  - the user clicks the Google sign-in button
+18:23:39.337 [main] INFO  - the user enters an invalid email from excel
+18:24:03.352 [main] INFO  - the user is on the Home page
+18:24:03.365 [main] INFO  - the user navigates to the Upcoming Bikes page
+18:24:06.455 [main] INFO  - the user applies the Honda brand filter
+18:24:09.823 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+18:24:12.672 [main] INFO  - each bike should have a non empty name
+18:24:12.677 [main] INFO  - each bike should have a non empty price
+18:24:12.678 [main] INFO  - each bike should have a non empty expected launch date
+18:24:30.586 [main] INFO  - the user is on Home page
+18:24:30.597 [main] INFO  - the user is on Home page
+18:27:19.855 [main] INFO  - the user is on the home page
+18:27:20.000 [main] INFO  - the user clicks the login icon
+18:27:20.514 [main] INFO  - the user clicks the Google sign-in button
+18:27:23.186 [main] INFO  - the user enters an invalid email from excel
+18:27:27.202 [main] INFO  - the user clicks Next
+18:27:27.913 [main] INFO  - error message should be displayed
+18:27:46.713 [main] INFO  - the user is on the home page
+18:27:46.724 [main] INFO  - the user clicks the login icon
+18:27:47.278 [main] INFO  - the user clicks the Google sign-in button
+18:27:50.046 [main] INFO  - the user enters an invalid email from excel
+18:27:53.198 [main] INFO  - the user clicks Next
+18:27:53.844 [main] INFO  - error message should be displayed
+18:28:06.260 [main] INFO  - the user is on the home page
+18:28:06.264 [main] INFO  - the user clicks the login icon
+18:28:06.438 [main] INFO  - the user clicks the Google sign-in button
+18:28:16.486 [main] INFO  - the user enters an invalid email from excel
+18:28:24.014 [main] INFO  - the user clicks Next
+18:28:24.120 [main] INFO  - error message should be displayed
+18:28:36.676 [main] INFO  - the user is on the home page
+18:28:36.683 [main] INFO  - the user clicks the login icon
+18:28:37.009 [main] INFO  - the user clicks the Google sign-in button
+18:28:39.209 [main] INFO  - the user enters an invalid email from excel
+18:28:41.588 [main] INFO  - the user clicks Next
+18:28:41.898 [main] INFO  - error message should be displayed
+18:28:53.131 [main] INFO  - the user is on the home page
+18:28:53.134 [main] INFO  - the user clicks the login icon
+18:28:53.273 [main] INFO  - the user clicks the Google sign-in button
+18:28:55.474 [main] INFO  - the user enters an invalid email from excel
+18:28:58.115 [main] INFO  - the user clicks Next
+18:28:58.404 [main] INFO  - error message should be displayed
+18:29:09.495 [main] INFO  - the user is on the Home page
+18:29:09.497 [main] INFO  - the user navigates to the Upcoming Bikes page
+18:29:11.891 [main] INFO  - the user applies the Honda brand filter
+18:29:13.637 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+18:29:14.411 [main] INFO  - each bike should have a non empty name
+18:29:14.412 [main] INFO  - each bike should have a non empty price
+18:29:14.413 [main] INFO  - each bike should have a non empty expected launch date
+18:29:25.022 [main] INFO  - the user is on Home page
+18:29:25.023 [main] INFO  - the user is on Home page
+18:29:27.620 [main] INFO  - the user selects Chennai
+18:29:27.808 [main] INFO  - the popular used cars should be displayed
+10:44:19.043 [main] INFO  - the user is on the home page
+10:44:19.076 [main] INFO  - the user clicks the login icon
+10:44:19.337 [main] INFO  - the user clicks the Google sign-in button
+10:44:21.654 [main] INFO  - the user enters an invalid email from excel
+10:44:23.918 [main] INFO  - the user clicks Next
+10:44:24.226 [main] INFO  - error message should be displayed
+10:44:32.910 [main] INFO  - the user is on the home page
+10:44:32.913 [main] INFO  - the user clicks the login icon
+10:44:33.245 [main] INFO  - the user clicks the Google sign-in button
+10:44:35.505 [main] INFO  - the user enters an invalid email from excel
+10:44:37.758 [main] INFO  - the user clicks Next
+10:44:38.064 [main] INFO  - error message should be displayed
+10:44:46.198 [main] INFO  - the user is on the home page
+10:44:46.205 [main] INFO  - the user clicks the login icon
+10:44:46.529 [main] INFO  - the user clicks the Google sign-in button
+10:44:48.754 [main] INFO  - the user enters an invalid email from excel
+10:44:51.007 [main] INFO  - the user clicks Next
+10:44:51.313 [main] INFO  - error message should be displayed
+10:45:11.388 [main] INFO  - the user is on the home page
+10:45:11.392 [main] INFO  - the user clicks the login icon
+10:45:11.792 [main] INFO  - the user clicks the Google sign-in button
+10:45:14.013 [main] INFO  - the user enters an invalid email from excel
+10:45:16.309 [main] INFO  - the user clicks Next
+10:45:16.591 [main] INFO  - error message should be displayed
+10:45:25.381 [main] INFO  - the user is on the home page
+10:45:25.386 [main] INFO  - the user clicks the login icon
+10:45:25.700 [main] INFO  - the user clicks the Google sign-in button
+10:45:27.951 [main] INFO  - the user enters an invalid email from excel
+10:45:30.158 [main] INFO  - the user clicks Next
+10:45:30.457 [main] INFO  - error message should be displayed
+10:45:41.690 [main] INFO  - the user is on the Home page
+10:45:41.692 [main] INFO  - the user navigates to the Upcoming Bikes page
+10:45:44.118 [main] INFO  - the user applies the Honda brand filter
+10:45:45.926 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+10:45:46.877 [main] INFO  - each bike should have a non empty name
+10:45:46.877 [main] INFO  - each bike should have a non empty price
+10:45:46.877 [main] INFO  - each bike should have a non empty expected launch date
+10:45:58.415 [main] INFO  - the user is on Home page
+10:45:58.416 [main] INFO  - the user is on Home page
+10:46:00.933 [main] INFO  - the user selects Chennai
+10:46:01.216 [main] INFO  - the popular used cars should be displayed
+13:30:43.891 [main] INFO  - the user is on the home page
+13:30:43.937 [main] INFO  - the user clicks the login icon
+13:30:44.252 [main] INFO  - the user clicks the Google sign-in button
+13:30:46.541 [main] INFO  - the user enters an invalid email from excel
+13:30:48.794 [main] INFO  - the user clicks Next
+13:30:49.082 [main] INFO  - error message should be displayed
+13:30:57.913 [main] INFO  - the user is on the home page
+13:30:57.916 [main] INFO  - the user clicks the login icon
+13:30:58.196 [main] INFO  - the user clicks the Google sign-in button
+13:31:00.446 [main] INFO  - the user enters an invalid email from excel
+13:31:03.252 [main] INFO  - the user clicks Next
+13:31:03.545 [main] INFO  - error message should be displayed
+13:31:14.299 [main] INFO  - the user is on the home page
+13:31:14.299 [main] INFO  - the user clicks the login icon
+13:31:14.482 [main] INFO  - the user clicks the Google sign-in button
+13:31:16.696 [main] INFO  - the user enters an invalid email from excel
+13:31:18.721 [main] INFO  - the user clicks Next
+13:31:18.912 [main] INFO  - error message should be displayed
+13:31:26.672 [main] INFO  - the user is on the home page
+13:31:26.681 [main] INFO  - the user clicks the login icon
+13:31:26.981 [main] INFO  - the user clicks the Google sign-in button
+13:31:29.462 [main] INFO  - the user enters an invalid email from excel
+13:31:33.118 [main] INFO  - the user clicks Next
+13:31:33.495 [main] INFO  - error message should be displayed
+13:31:43.404 [main] INFO  - the user is on the home page
+13:31:43.407 [main] INFO  - the user clicks the login icon
+13:31:43.726 [main] INFO  - the user clicks the Google sign-in button
+13:31:46.078 [main] INFO  - the user enters an invalid email from excel
+13:31:48.400 [main] INFO  - the user clicks Next
+13:31:48.769 [main] INFO  - error message should be displayed
+13:31:57.939 [main] INFO  - the user is on the Home page
+13:31:57.941 [main] INFO  - the user navigates to the Upcoming Bikes page
+13:32:04.492 [main] INFO  - the user is on Home page
+13:32:04.496 [main] INFO  - the user is on Home page
+13:32:10.806 [main] INFO  - the user selects Chennai
+13:32:11.063 [main] INFO  - the popular used cars should be displayed
+13:33:16.437 [main] INFO  - the user is on the home page
+13:33:16.488 [main] INFO  - the user clicks the login icon
+13:33:16.726 [main] INFO  - the user clicks the Google sign-in button
+13:33:19.037 [main] INFO  - the user enters an invalid email from excel
+13:33:21.340 [main] INFO  - the user clicks Next
+13:33:21.639 [main] INFO  - error message should be displayed
+13:33:32.188 [main] INFO  - the user is on the home page
+13:33:32.188 [main] INFO  - the user clicks the login icon
+13:33:32.370 [main] INFO  - the user clicks the Google sign-in button
+13:33:34.677 [main] INFO  - the user enters an invalid email from excel
+13:33:36.985 [main] INFO  - the user clicks Next
+13:33:37.340 [main] INFO  - error message should be displayed
+13:33:47.663 [main] INFO  - the user is on the home page
+13:33:47.667 [main] INFO  - the user clicks the login icon
+13:33:47.829 [main] INFO  - the user clicks the Google sign-in button
+13:33:50.051 [main] INFO  - the user enters an invalid email from excel
+13:33:52.221 [main] INFO  - the user clicks Next
+13:33:52.381 [main] INFO  - error message should be displayed
+13:34:01.905 [main] INFO  - the user is on the home page
+13:34:01.913 [main] INFO  - the user clicks the login icon
+13:34:02.120 [main] INFO  - the user clicks the Google sign-in button
+13:34:04.389 [main] INFO  - the user enters an invalid email from excel
+13:34:06.544 [main] INFO  - the user clicks Next
+13:34:06.824 [main] INFO  - error message should be displayed
+13:34:17.443 [main] INFO  - the user is on the home page
+13:34:17.443 [main] INFO  - the user clicks the login icon
+13:34:17.620 [main] INFO  - the user clicks the Google sign-in button
+13:34:19.909 [main] INFO  - the user enters an invalid email from excel
+13:34:22.018 [main] INFO  - the user clicks Next
+13:34:22.289 [main] INFO  - error message should be displayed
+13:34:32.527 [main] INFO  - the user is on the Home page
+13:34:32.527 [main] INFO  - the user navigates to the Upcoming Bikes page
+13:34:35.100 [main] INFO  - the user applies the Honda brand filter
+13:34:36.988 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+13:34:38.080 [main] INFO  - each bike should have a non empty name
+13:34:38.085 [main] INFO  - each bike should have a non empty price
+13:34:38.085 [main] INFO  - each bike should have a non empty expected launch date
+13:34:48.254 [main] INFO  - the user is on Home page
+13:34:48.254 [main] INFO  - the user is on Home page
+13:34:51.210 [main] INFO  - the user selects Chennai
+13:34:51.442 [main] INFO  - the popular used cars should be displayed
+14:21:19.895 [main] INFO  - the user is on the home page
+14:21:19.946 [main] INFO  - the user clicks the login icon
+14:21:20.144 [main] INFO  - the user clicks the Google sign-in button
+14:21:22.344 [main] INFO  - the user enters an invalid email from excel
+14:21:24.707 [main] INFO  - the user clicks Next
+14:21:25.026 [main] INFO  - error message should be displayed
+14:21:31.560 [main] INFO  - the user is on the home page
+14:21:31.563 [main] INFO  - the user clicks the login icon
+14:21:32.020 [main] INFO  - the user clicks the Google sign-in button
+14:21:34.233 [main] INFO  - the user enters an invalid email from excel
+14:21:36.362 [main] INFO  - the user clicks Next
+14:21:36.695 [main] INFO  - error message should be displayed
+14:21:54.056 [main] INFO  - the user is on the home page
+14:21:54.060 [main] INFO  - the user clicks the login icon
+14:21:54.496 [main] INFO  - the user clicks the Google sign-in button
+14:22:01.498 [main] INFO  - the user is on the home page
+14:22:01.501 [main] INFO  - the user clicks the login icon
+14:22:06.940 [main] INFO  - the user is on the home page
+14:22:06.942 [main] INFO  - the user clicks the login icon
+14:22:07.086 [main] INFO  - the user clicks the Google sign-in button
+14:22:24.415 [main] INFO  - the user is on the Home page
+14:22:24.417 [main] INFO  - the user navigates to the Upcoming Bikes page
+14:22:31.601 [main] INFO  - the user is on Home page
+14:22:31.603 [main] INFO  - the user is on Home page
+14:22:34.822 [main] INFO  - the user selects Chennai
+14:22:34.997 [main] INFO  - the popular used cars should be displayed

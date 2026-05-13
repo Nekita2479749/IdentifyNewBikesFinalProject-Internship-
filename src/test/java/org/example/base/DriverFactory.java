@@ -9,13 +9,14 @@ public class DriverFactory {
     //For opening the Browser
     public static void initDriver() {
         ChromeOptions options=new ChromeOptions();
+        options.addArguments("--disable-notifications");
         options.addArguments("--disable-blink-features=AutomationControlled");
         options.setExperimentalOption("excludeSwitches",new String[]{"enable-automation"});
         options.setExperimentalOption("useAutomationExtension",false);
 
         driver=new ChromeDriver(options);
         driver.manage().window().maximize();
-        driver.get(ConfigReader.get("base.url"));
+        driver.get(ConfigReader.get("base_url"));
         System.out.println("Browser opened and ZigWheels loaded!");
     }
     public static WebDriver getDriver(){
